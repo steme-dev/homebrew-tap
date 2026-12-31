@@ -1,9 +1,9 @@
 class StemeWorkbench < Formula
   desc "Window on a steme standard while an agent writes it"
   homepage "https://github.com/steme-dev/steme-workbench"
-  url "https://github.com/steme-dev/homebrew-tap/releases/download/v0.1.0-pre.4/steme-workbench-0.1.0-pre.4-aarch64-apple-darwin.tar.gz"
-  version "0.1.0-pre.4"
-  sha256 "63e8fad959c4ecdab33170d4c93540eac6574c3d2a05db1dc7ffce5046589008"
+  url "https://github.com/steme-dev/homebrew-tap/releases/download/v0.1.0-pre.5/steme-workbench-0.1.0-pre.5-aarch64-apple-darwin.tar.gz"
+  version "0.1.0-pre.5"
+  sha256 "752052ef2a6b3d75495f3b3f7aa21c10e93aa711dd8ea8192cbebebe0828e505"
   license :cannot_represent
 
   depends_on arch: :arm64
